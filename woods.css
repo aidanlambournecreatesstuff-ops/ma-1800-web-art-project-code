@@ -1,8 +1,10 @@
+/* Univeral background styling */
 body{
     background-color: black;
     position: relative;
 }
 
+/* Univeral hyperlink styling */
 a:link{
   text-decoration: none;
 }            
@@ -13,6 +15,7 @@ a:hover{
   color: red;
 }
 
+/* Different box placements (classes and IDs for ease) used throughout the pages */
 .box {
   position: absolute;
 }
