@@ -100,7 +100,7 @@ Using creepy-eye.jpg and creepy-smile.jpg, I made the image using <a href= "http
 secret-1.jpg is used in the following page:
 - 706c656173652073746179.html
 
-**animated-favicion.ico** <br>
+**retina-woods-favicion.ico** <br>
 Using <a href="https://www.favicon.cc/">Favicon.cc</a>, I was able to make a small favicon. <br>
 I then used this favicon for every page of Retina Woods. <br>
 
